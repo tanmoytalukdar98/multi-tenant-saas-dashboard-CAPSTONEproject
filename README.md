@@ -110,23 +110,6 @@ This ensures:
 
 ---
 
-# 🚀 Deployment
-
-## Frontend
-- Vercel
-
-## Backend
-- Railway / Render
-
----
-
-# 👨‍💻 Authors
-
-- Tanmoy Talukdar
-- Arnav Srivastava
-
----
-
 # 📜 License
 
 This project is built for educational and learning purposes.
